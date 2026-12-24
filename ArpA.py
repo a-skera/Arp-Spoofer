@@ -98,7 +98,8 @@ def main():
     while True:
         user_input = input("\n[?] Do you want to send another ARP packet? (y/n): ").strip().lower()
         if user_input == 'y':
-            sendp(constructed_packet, iface=selected_interface, verbose=False)    
+            sendp(constructed_packet, iface=selected_interface, verbose=False)  
+            print(constructed_packet['ARP'].summary())  
             print("[+] ARP packet sent successfully.")
             
         elif user_input == 'n':
