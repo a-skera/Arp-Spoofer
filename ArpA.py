@@ -89,7 +89,12 @@ def ARPSpoofer():
         
 
 def main():
-    constructed_packet, selected_interface = ARPSpoofer()
+    try:
+
+        constructed_packet, selected_interface = ARPSpoofer()
+    except Exception as e:
+            print("[!] Error constructing ARP packet:", e)
+
     while True:
         user_input = input("\n[?] Do you want to send another ARP packet? (y/n): ").strip().lower()
         if user_input == 'y':
