@@ -14,4 +14,4 @@ It:
 This script can disrupt or expose network traffic and should only be used in an authorized lab or with explicit permission.
 
 
-NOTICE: The interface detector is very important in situations such as VMs or specific NICs that were assigned to a specific LANs.
+NOTICE: The interface detector is very important in situations such as VMs or specific NICs that were assigned to specific LANs.
